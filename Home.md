@@ -1,2 +1,2 @@
 A simple way to search for trees based on filtering by any attribute you can...
-![alt](/wiki/screenshots/screenshot1.png)
+![alt text](screenshots/screenshot1.png "Description goes here")
